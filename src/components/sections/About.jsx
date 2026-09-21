@@ -67,7 +67,7 @@ const About = () => {
 
               <img
                 src={aboutImage}
-                alt="Silver Shades Event Experience"
+                alt="Event Shades Event Experience"
                 className="
                 h-full
                 w-full
@@ -139,7 +139,7 @@ const About = () => {
               text-yellow-500
               "
             >
-              About Silver Shades
+              About Event Shades
             </p>
 
             <h2
@@ -177,7 +177,7 @@ const About = () => {
             >
 
               <p>
-                Silver Shades Event Planner transforms special occasions into
+                Event Shades Event Planner transforms special occasions into
                 unforgettable experiences through creative concepts, elegant
                 designs, and flawless execution.
               </p>

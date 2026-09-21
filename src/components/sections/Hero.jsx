@@ -110,7 +110,7 @@ const Hero = () => {
             sm:text-sm
             "
           >
-            Silver Shades Event Planner
+            Event Shades Event Planner
           </p>
 
           <h1
@@ -155,7 +155,7 @@ const Hero = () => {
             "
           >
             From intimate celebrations to unforgettable luxury experiences,
-            Silver Shades brings elegance, creativity, and perfection to every
+            Event Shades brings elegance, creativity, and perfection to every
             occasion.
           </p>
 

@@ -32,7 +32,7 @@ text:"+91 XXXXX XXXXX"
 {
 icon:Mail,
 title:"Email",
-text:"hello@silvershades.com"
+text:"hello@eventshades.com"
 }
 
 ];

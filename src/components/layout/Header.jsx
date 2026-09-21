@@ -85,7 +85,7 @@ const Header = () => {
               sm:text-xl
               "
             >
-              SILVER
+              EVENT
               <span className="text-yellow-500">
                 {" "}SHADES
               </span>
@@ -200,7 +200,7 @@ const Header = () => {
                 text-white
                 "
               >
-                SILVER
+                EVENT
                 <span className="text-yellow-500">
                   {" "}SHADES
                 </span>

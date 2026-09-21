@@ -122,7 +122,7 @@ const Footer = () => {
               text-white
               "
             >
-              SILVER
+              EVENT
               <span className="text-yellow-500">
                 {" "}SHADES
               </span>
@@ -265,7 +265,7 @@ const Footer = () => {
                   size={17}
                   className="text-yellow-500"
                 />
-                hello@silvershades.com
+                hello@eventshades.com
               </p>
             </div>
 
@@ -317,7 +317,7 @@ const Footer = () => {
         >
 
           <p className="text-gray-600 text-xs">
-            © 2026 Silver Shades Event Planner. All rights reserved.
+            © 2026 Event Shades Event Planner. All rights reserved.
           </p>
           <p
             className="

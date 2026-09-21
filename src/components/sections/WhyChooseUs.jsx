@@ -119,7 +119,7 @@ tracking-[0.5em]
 text-xs
 "
 >
-The Silver Shades Experience
+The Event Shades Experience
 </p>
 
 
